@@ -76,6 +76,7 @@ jobs:
           cp visualization/Decision_Engine_Neural_Map.html _site/index.html
           cp visualization/Decision_Engine_Neural_Map.html _site/Decision_Engine_Neural_Map.html
           cp visualization/Decision_Engine_Neural_Map_Alternative.html _site/Alternative_Decision_Map.html
+          cp visualization/Decision_Engine_Neural_Motion_Graphic.html _site/Decision_Engine_Neural_Motion_Graphic.html
           mkdir -p _site/investigation
           cp investigation/index.html investigation/styles.css _site/investigation/
           cp investigation/app.mjs investigation/scene.mjs investigation/engine.mjs investigation/data.mjs investigation/repository.mjs _site/investigation/

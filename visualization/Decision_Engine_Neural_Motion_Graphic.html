@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03060b">
+<meta name="description" content="A portrait motion graphic interpreting the Core Residential Investment Decision Engine as a living evidence and principle network.">
+<title>Core — Decision Field</title>
+<style>
+:root{color-scheme:dark;--ink:#eef2f3;--muted:#92a0aa;--cyan:#a3e3e5;--teal:#56bac5;--amber:#f2b866;--rose:#f29aab;--bg:#03060b}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#020408}
+body{display:grid;place-items:center;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.poster{position:relative;isolation:isolate;overflow:hidden;flex:none;width:min(100vw,56.25svh);height:min(100svh,177.7778vw);aspect-ratio:9/16;background:var(--bg);box-shadow:0 30px 100px rgba(0,0,0,.64)}
+@media(max-aspect-ratio:9/16){.poster{width:100vw;height:100svh;aspect-ratio:auto}}
+#field{position:absolute;inset:0;width:100%;height:100%;display:block}
+.veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(3,6,11,.92) 0%,rgba(3,6,11,.55) 17%,transparent 32%,transparent 73%,rgba(3,6,11,.36) 86%,rgba(3,6,11,.88) 100%)}
+.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.91' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E");mix-blend-mode:screen}
+.masthead,.footer{position:absolute;z-index:2;left:7.6%;right:7.6%;display:flex;justify-content:space-between;gap:12px;font-family:"Courier New",monospace;text-transform:uppercase;letter-spacing:.13em}
+.masthead{top:4.2%;align-items:center;font-size:clamp(8px,2vw,11px);color:rgba(229,238,240,.76)}
+.masthead .brand{color:#f4f5f2;font-weight:700}
+.masthead .version{color:rgba(173,195,201,.6);text-align:right}
+.caption{position:absolute;z-index:2;left:7.6%;right:7.6%;top:11.3%;min-height:130px;transition:opacity .36s ease,transform .55s cubic-bezier(.2,.8,.2,1);transform:translateY(0)}
+.caption.out{opacity:0;transform:translateY(8px)}
+.kicker{margin:0 0 9px;font:600 clamp(9px,2.3vw,12px)/1.2 "Courier New",monospace;letter-spacing:.17em;text-transform:uppercase;color:var(--cyan)}
+h1{margin:0;max-width:92%;font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,7vw,49px);line-height:.98;font-weight:400;letter-spacing:-.035em;text-wrap:balance;text-shadow:0 2px 28px rgba(1,4,7,.5)}
+.subtitle{max-width:89%;margin:12px 0 0;font-size:clamp(11px,2.8vw,15px);line-height:1.4;color:rgba(220,230,231,.78);letter-spacing:.005em}
+.footer{z-index:2;bottom:4.5%;align-items:end;color:rgba(201,215,218,.57);font-size:clamp(7px,1.75vw,10px);line-height:1.45}
+.footer .right{text-align:right;max-width:45%}
+.overline{position:absolute;z-index:2;top:48%;left:7.6%;font:500 clamp(8px,1.9vw,10px)/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:rgba(203,218,222,.52);writing-mode:vertical-rl;transform:rotate(180deg)}
+.sidecode{position:absolute;z-index:2;top:47%;right:7.6%;font:500 clamp(8px,1.9vw,10px)/1 "Courier New",monospace;letter-spacing:.16em;color:rgba(203,218,222,.46);writing-mode:vertical-rl}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:normal!important;border:0!important}
+@media(prefers-reduced-motion:reduce){.caption{transition:none}.grain{display:none}}
+</style>
+</head>
+<body>
+<main class="poster" aria-label="Core decision field motion graphic">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="masthead">
+    <span class="brand">CORE / DECISION ENGINE</span>
+    <span class="version">35 PRINCIPLES · G0—G9</span>
+  </header>
+  <section class="caption" id="caption" aria-live="polite">
+    <p class="kicker" id="kicker">01 / Evidence field</p>
+    <h1 id="headline">The signal enters.</h1>
+    <p class="subtitle" id="subtitle">Official records · transactions · field observation · informed judgment</p>
+  </section>
+  <div class="overline" aria-hidden="true">Evidence · Interpretation · Decision</div>
+  <div class="sidecode" aria-hidden="true">ORDERED · CONDITIONAL · REVIEWABLE</div>
+  <footer class="footer">
+    <span>FRAMEWORK IN MOTION</span>
+    <span class="right">ILLUSTRATIVE TRACE · NO CASE STATE OR RESULT</span>
+  </footer>
+  <div class="sr-only">
+    <p>This animated graphic interprets the Core Residential Investment Decision Engine. It is not a property assessment and shows no case state or gate pass. Evidence and informed judgment remain distinct. Evidence–Judgment Divergence is a cross-gate investigation control, not a new gate: test data limitation, judgment bias, omitted variable and structural change, form a falsifiable hypothesis, and route supported findings to existing Core principles. The 35 frozen principles are shown as a connected field. The ordered gates are: G0 Reference-Price Validity; G1 Market Mechanism; G2 Buyer Universe; G3 Project Quality; G4 Unit Quality; G5 Price or Mispricing; G6 Exit Architecture; G7 Financing or Terminal Risk; G8 Portfolio or Opportunity Cost; G9 Capital Decision. Admission follows the passed contiguous prefix. The first unresolved gate holds admission; later positive diagnostics remain conditional. G9 has only four decisions: Deploy, Defer, Reject, and Preserve Capacity. The learning loop records misses, falsifies explanations, tests candidates, reviews outcomes and applies the existing promotion threshold.</p>
+    <h2>The 35 Core principles</h2>
+    <ol>
+      <li>Context-Adaptive Factor Importance</li><li>Property Value Causal Chain</li><li>Premium / Vibe as Revealed Preference</li><li>Demographic / Identity Orientation</li><li>Intergenerational / Location-First Demand</li><li>Township Maturity</li><li>Master Developer / Curated Ecosystem</li><li>Supply</li><li>Premium Formation / Overheat</li><li>Dynamic Price Ceiling</li><li>PSF vs Absolute Quantum</li><li>Small-Unit / Affordable-Aspirational Compression</li><li>TOD: Access Friction vs Residential Penalty</li><li>Permanent Externalities</li><li>Operational Livability</li><li>Low Density / Tenure</li><li>Urban Renewal</li><li>Destination vs Daily-Living Anchor</li><li>Project Premium vs Address Premium</li><li>Newness Premium Decay / Convenience Reversion</li><li>Scarcity</li><li>Investor vs Owner-Occupier Positioning</li><li>Liquidity</li><li>Reference-Set Migration</li><li>Management / Governance</li><li>Dynamic Comparable Mapping</li><li>Buyer Pool Transfer</li><li>Lifecycle Stage != Price Recognition Stage</li><li>Thesis-Expression / No Trade</li><li>Reference-Price Validity / Clearing Price</li><li>Pure Own-Stay vs Multi-Anchor Location Demand</li><li>Second-Order Beneficiary Requires Transmission</li><li>Aggregate Demand != Unified Buyer Pool</li><li>Usage Demand != Ownership Premium</li><li>Location-Demand Source Decomposition</li>
+    </ol>
+  </div>
+</main>
+<script>
+(() => {
+  "use strict";
+  const poster = document.querySelector(".poster");
+  const canvas = document.getElementById("field");
+  const ctx = canvas.getContext("2d", {alpha:false});
+  const caption = document.getElementById("caption");
+  const kickerEl = document.getElementById("kicker");
+  const headlineEl = document.getElementById("headline");
+  const subtitleEl = document.getElementById("subtitle");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const W = 900, H = 1600, LOOP = 40;
+  const principleNames = [
+    "Context-adaptive factor importance","Property value causal chain","Premium as revealed preference","Identity translated into buyer depth","Location-first demand","Township maturity","Master developer ecosystem","Effective competing supply","Premium formation and overheat","Dynamic price ceiling","PSF versus absolute quantum","Small-unit compression","Access friction versus residential penalty","Permanent externalities","Operational livability","Low density and tenure","Urban renewal","Daily-living anchors","Project versus address premium","Newness premium decay","Desirable scarcity","Investor versus owner-occupier","Liquidity","Reference-set migration","Management and governance","Dynamic comparable mapping","Buyer-pool transfer","Lifecycle versus price recognition","Thesis, expression or no trade","Reference-price validity","Own-stay and multi-anchor demand","Transmission to second-order beneficiaries","Aggregate demand versus one buyer pool","Usage demand versus ownership premium","Location-demand source decomposition"
+  ];
+  const gateNames = [
+    "Reference-price validity","Market mechanism","Buyer universe","Project quality","Unit quality",
+    "Price / mispricing","Exit architecture","Financing / terminal risk","Portfolio / opportunity cost","Capital decision"
+  ];
+  let width = 0, height = 0, scale = 1;
+  let signature = "";
+  const seed = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123; return x - Math.floor(x); };
+  const coreNodes = principleNames.map((name,i) => {
+    const a = i * 2.399963229728653;
+    const r = 76 + Math.sqrt(i + 1) * 30.5;
+    return {x:450 + Math.cos(a) * r * 1.02, y:790 + Math.sin(a) * r * 1.18, name:name, id:i+1, phase:seed(i+8)*6.28};
+  });
+  const gates = Array.from({length:10},(_,i) => {
+    const a = -Math.PI/2 + i * (Math.PI*2/10);
+    return {x:450 + Math.cos(a)*314, y:790 + Math.sin(a)*388, id:i, phase:i*0.71};
+  });
+  const dust = Array.from({length:220},(_,i) => ({
+    x:seed(i+21)*W, y:seed(i+561)*H, r:.35+seed(i+1021)*1.2, a:.12+seed(i+821)*.48, p:seed(i+381)*6.28, v:.025+seed(i+1281)*.11
+  }));
+  const streams = [
+    [0,530,120,540,292,704,450,790],
+    [900,560,784,584,620,722,450,790],
+    [0,940,139,913,282,834,450,790],
+    [900,1070,758,1010,611,854,450,790],
+    [132,1370,230,1190,356,941,450,790],
+    [774,1370,690,1160,547,943,450,790]
+  ];
+  const outputs = [
+    {x:226,y:1318,t:"DEPLOY"},{x:365,y:1378,t:"DEFER"},{x:535,y:1378,t:"REJECT"},{x:674,y:1318,t:"PRESERVE CAPACITY"}
+  ];
+  const sceneFor = (t) => {
+    if (t < 4) return {key:"evidence",k:"01 / EVIDENCE FIELD",h:"The signal enters.",s:"Official records · transactions · field observation · informed judgment",tag:"Evidence stays distinct from interpretation."};
+    if (t < 8) return {key:"divergence",k:"02 / CROSS-GATE CONTROL",h:"Evidence ↔ judgment",s:"A material gap starts an investigation. Neither side wins by default.",tag:"DATA LIMIT · BIAS · OMISSION · STRUCTURAL CHANGE"};
+    if (t < 18) {
+      const p = principleNames[Math.floor((t-8)*1.05)%principleNames.length];
+      return {key:"core",k:"03 / THE CORE",h:"35 principles.",s:p,tag:"A connected field of existing mechanisms."};
+    }
+    if (t < 28) {
+      const i = Math.min(9,Math.floor(t-18));
+      return {key:"gates",k:"04 / ORDERED GATES · "+String(i+1).padStart(2,"0")+" OF 10",h:"G"+i+" — "+gateNames[i]+".",s:"One ordered funnel. No later positive signal clears an earlier unresolved gate.",tag:"G0 → G1 → G2 → G3 → G4 → G5 → G6 → G7 → G8 → G9"};
+    }
+    if (t < 32) return {key:"hold",k:"05 / FIRST UNRESOLVED",h:"Hold the admission.",s:"Later positive diagnostics stay conditional.",tag:"The amber hold is a rule rail, not an extra gate."};
+    if (t < 36) return {key:"decisions",k:"06 / G9 · FOUR EXISTING DECISIONS",h:"Four outcomes.",s:"Deploy · Defer · Reject · Preserve Capacity",tag:"The graphic presents the choices; it does not select one."};
+    return {key:"learning",k:"07 / LEARNING LOOP",h:"Test. Record. Learn.",s:"Misses · falsification · candidate tests · outcome review",tag:"Evidence returns to the framework's existing threshold."};
+  };
+  function resize() {
+    const r = poster.getBoundingClientRect();
+    width = r.width; height = r.height;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+    scale = Math.max(width/W,height/H) * dpr;
+  }
+  function cubic(p,t) {
+    const u = 1-t, tt=t*t, uu=u*u;
+    return {x:uu*u*p[0]+3*uu*t*p[2]+3*u*tt*p[4]+tt*t*p[6], y:uu*u*p[1]+3*uu*t*p[3]+3*u*tt*p[5]+tt*t*p[7]};
+  }
+  function drawGlow(x,y,r,color,alpha) {
+    const g=ctx.createRadialGradient(x,y,0,x,y,r);
+    g.addColorStop(0,color.replace("ALPHA",String(alpha)));
+    g.addColorStop(1,color.replace("ALPHA","0"));
+    ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+  }
+  function rgba(r,g,b,a) { return "rgba("+r+","+g+","+b+","+a+")"; }
+  function drawDust(t) {
+    ctx.save();ctx.globalCompositeOperation="screen";
+    for (const d of dust) {
+      const x=(d.x + Math.sin(t*d.v+d.p)*7 + W)%W;
+      const y=(d.y + Math.cos(t*d.v*.6+d.p)*11 + H)%H;
+      const blink=.5+.5*Math.sin(t*.7+d.p);
+      ctx.globalAlpha=d.a*(.38+blink*.62);
+      ctx.fillStyle=iColor(d.p);
+      ctx.beginPath();ctx.arc(x,y,d.r,0,Math.PI*2);ctx.fill();
+    }
+    ctx.restore();ctx.globalAlpha=1;
+  }
+  function iColor(p) { return p%3<1 ? "#bde7e8" : (p%3<2 ? "#91cbd0" : "#efb9c1"); }
+  function drawNebula(t) {
+    ctx.save();ctx.globalCompositeOperation="screen";
+    const clouds=[
+      {x:322+Math.sin(t*.11)*40,y:660+Math.cos(t*.13)*54,r:310,c:"rgba(70,154,183,"},
+      {x:594+Math.cos(t*.09)*49,y:812+Math.sin(t*.12)*46,r:290,c:"rgba(182,88,121,"},
+      {x:415+Math.sin(t*.08+1)*44,y:1040+Math.cos(t*.10)*41,r:270,c:"rgba(210,132,112,"}
+    ];
+    for(const c of clouds){const g=ctx.createRadialGradient(c.x,c.y,2,c.x,c.y,c.r);g.addColorStop(0,c.c+"0.16)");g.addColorStop(.44,c.c+"0.055)");g.addColorStop(1,c.c+"0)");ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+    for(let strand=0;strand<12;strand++){
+      const phase=t*.12+strand*.51;
+      ctx.beginPath();
+      for(let j=0;j<=56;j++){
+        const q=j/56, y=455+q*690;
+        const x=450+Math.sin(q*8.2+phase)*155+Math.sin(q*19+phase*1.3)*42+(strand-5.5)*11;
+        if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+      }
+      ctx.strokeStyle=rgba(strand%2?229:116,strand%2?158:208,strand%2?171:220,.012+((strand%4)*.005));
+      ctx.lineWidth=strand%3===0?1.1:.65;ctx.stroke();
+    }
+    ctx.restore();
+  }
+  function drawNetwork(t) {
+    ctx.save();ctx.globalCompositeOperation="screen";
+    for(let i=0;i<coreNodes.length;i++){
+      const a=coreNodes[i];
+      const ax=a.x+Math.sin(t*.24+a.phase)*5, ay=a.y+Math.cos(t*.2+a.phase)*6;
+      for(let j=i+1;j<coreNodes.length;j++){
+        const b=coreNodes[j];
+        const bx=b.x+Math.sin(t*.24+b.phase)*5, by=b.y+Math.cos(t*.2+b.phase)*6;
+        const d=Math.hypot(ax-bx,ay-by);
+        if(d<129){
+          const shimmer=.5+.5*Math.sin(t*.48+i*.39+j*.17);
+          ctx.strokeStyle=rgba(126,190,203,.025+(.12*(1-d/129))*(.35+shimmer*.65));
+          ctx.lineWidth=.45+shimmer*.35;ctx.beginPath();ctx.moveTo(ax,ay);
+          ctx.quadraticCurveTo(450+Math.sin(t*.12+i)*24,790+Math.cos(t*.11+j)*28,bx,by);ctx.stroke();
+        }
+      }
+    }
+    for(let i=0;i<gates.length;i++){
+      const a=gates[i],b=gates[(i+1)%gates.length];
+      const mx=(a.x+b.x)/2,my=(a.y+b.y)/2;
+      ctx.strokeStyle="rgba(169,202,208,.13)";ctx.lineWidth=.8;
+      ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.quadraticCurveTo(450+(mx-450)*.34,my+(790-my)*.16,b.x,b.y);ctx.stroke();
+      for(let k=0;k<3;k++){
+        const q=(t*.035+k/3+i*.083)%1;
+        const p=cubic([a.x,a.y,450+(mx-450)*.34,my+(790-my)*.16,450+(mx-450)*.34,my+(790-my)*.16,b.x,b.y],q);
+        drawGlow(p.x,p.y,13,"rgba(174,224,227,ALPHA)",.19);
+        ctx.fillStyle="rgba(213,239,237,.74)";ctx.beginPath();ctx.arc(p.x,p.y,1.5,0,Math.PI*2);ctx.fill();
+      }
+    }
+    for(let i=0;i<coreNodes.length;i++){
+      const n=coreNodes[i],p=.5+.5*Math.sin(t*.8+n.phase);
+      drawGlow(n.x,n.y,8+p*9,"rgba(153,216,219,ALPHA)",.09+p*.13);
+      ctx.fillStyle=rgba(200,230,231,.3+p*.34);ctx.beginPath();ctx.arc(n.x,n.y,1.5+p*.55,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle="rgba(202,218,220,.3)";ctx.font="9px Courier New";ctx.textAlign="center";ctx.fillText("5."+n.id,n.x,n.y-7);
+    }
+    for(let i=0;i<gates.length;i++){
+      const g=gates[i],pulse=.5+.5*Math.sin(t*.85+g.phase);
+      const active=sceneFor(t).key==="gates" && i===Math.min(9,Math.floor(t-18));
+      const color=active?"rgba(228,249,243,ALPHA)":"rgba(126,213,218,ALPHA)";
+      drawGlow(g.x,g.y,active?45:23,color,active?.32:.17+pulse*.08);
+      ctx.beginPath();ctx.arc(g.x,g.y,active?11:7.1,0,Math.PI*2);
+      ctx.strokeStyle=active?"rgba(225,248,243,.96)":"rgba(150,226,228,.74)";ctx.lineWidth=active?1.5:1;ctx.stroke();
+      ctx.fillStyle="rgba(230,243,240,.92)";ctx.beginPath();ctx.arc(g.x,g.y,active?3.5:2.3,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle=active?"rgba(249,252,245,.96)":"rgba(207,223,224,.62)";ctx.font="600 11px Courier New";ctx.textAlign="center";ctx.fillText("G"+i,g.x,g.y-16);
+    }
+    ctx.restore();
+  }
+  function drawStreams(t) {
+    ctx.save();ctx.globalCompositeOperation="lighter";
+    for(let s=0;s<streams.length;s++){
+      const p=streams[s];
+      ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.bezierCurveTo(p[2],p[3],p[4],p[5],p[6],p[7]);
+      const grad=ctx.createLinearGradient(p[0],p[1],p[6],p[7]);
+      grad.addColorStop(0,"rgba(101,197,206,0)");grad.addColorStop(.53,"rgba(145,208,211,.1)");grad.addColorStop(1,"rgba(232,236,220,.23)");
+      ctx.strokeStyle=grad;ctx.lineWidth=1.3;ctx.stroke();
+      for(let k=0;k<13;k++){
+        let q=(t*.072+k/13+s*.117)%1;
+        const pt=cubic(p,q);
+        for(let tail=3;tail>=0;tail--){
+          const qt=Math.max(0,q-tail*.006);
+          const pp=cubic(p,qt);
+          const r=(1-tail*.19)*(1.3+(s%3)*.35);
+          ctx.fillStyle=tail===0?"rgba(221,239,231,.9)":"rgba(128,208,211,"+(0.18*(1-tail*.17))+")";
+          ctx.beginPath();ctx.arc(pp.x,pp.y,r,0,Math.PI*2);ctx.fill();
+        }
+        if(k%4===0)drawGlow(pt.x,pt.y,16,"rgba(140,220,218,ALPHA)",.13);
+      }
+    }
+    const lensGlow=.5+.5*Math.sin(t*1.1);
+    drawGlow(450,790,130,"rgba(192,127,160,ALPHA)",.14+lensGlow*.07);
+    drawGlow(450,790,56,"rgba(175,235,224,ALPHA)",.18+lensGlow*.1);
+    ctx.beginPath();ctx.arc(450,790,31+Math.sin(t*.55)*2,0,Math.PI*2);
+    ctx.strokeStyle="rgba(222,242,235,.8)";ctx.lineWidth=1.2;ctx.stroke();
+    ctx.beginPath();ctx.arc(450,790,43, t*.18,t*.18+Math.PI*1.58);
+    ctx.strokeStyle="rgba(111,215,220,.68)";ctx.lineWidth=1;ctx.stroke();
+    ctx.save();ctx.translate(450,790);ctx.rotate(Math.PI/4+t*.08);
+    ctx.strokeStyle="rgba(244,190,165,.58)";ctx.lineWidth=1;ctx.strokeRect(-8,-8,16,16);ctx.restore();
+    ctx.fillStyle="rgba(239,246,235,.92)";ctx.font="600 10px Courier New";ctx.textAlign="center";ctx.fillText("EVIDENCE / JUDGMENT",450,846);
+    ctx.restore();
+  }
+  function drawHold(t) {
+    const active=t>=28 && t<32;
+    const x=450,y=1260,pulse=.5+.5*Math.sin(t*2.1);
+    ctx.save();ctx.globalCompositeOperation="screen";
+    const path=[450,820,430,970,510,1110,x,y];
+    ctx.beginPath();ctx.moveTo(path[0],path[1]);ctx.bezierCurveTo(path[2],path[3],path[4],path[5],path[6],path[7]);
+    ctx.strokeStyle=active?"rgba(242,184,102,.64)":"rgba(242,184,102,.17)";ctx.lineWidth=active?1.8:1;ctx.stroke();
+    if(active){
+      drawGlow(x,y,86,"rgba(243,178,92,ALPHA)",.22+pulse*.13);
+      for(let k=0;k<15;k++){
+        const q=(t*.09+k/15)%1,pt=cubic(path,q);
+        ctx.fillStyle="rgba(255,205,126,"+(0.3+.55*(k%4)/4)+")";ctx.beginPath();ctx.arc(pt.x,pt.y,1.5+(k%3),0,Math.PI*2);ctx.fill();
+      }
+      ctx.beginPath();ctx.arc(x,y,21+pulse*5,0,Math.PI*2);ctx.strokeStyle="rgba(255,210,137,.9)";ctx.lineWidth=1.4;ctx.stroke();
+      ctx.fillStyle="rgba(255,218,159,.95)";ctx.font="600 12px Courier New";ctx.textAlign="center";ctx.fillText("HOLD",x,y+4);
+    }else{
+      ctx.beginPath();ctx.arc(x,y,7,0,Math.PI*2);ctx.strokeStyle="rgba(242,184,102,.34)";ctx.lineWidth=1;ctx.stroke();
+    }
+    ctx.restore();
+  }
+  function drawOutcomes(t) {
+    if(t<32 || t>=36)return;
+    ctx.save();ctx.globalCompositeOperation="screen";
+    const p=.55+.45*Math.sin((t-32)*Math.PI/2);
+    for(const o of outputs){
+      drawGlow(o.x,o.y,25,"rgba(164,211,218,ALPHA)",.11*p);
+      ctx.beginPath();ctx.arc(o.x,o.y,5,0,Math.PI*2);ctx.fillStyle="rgba(221,239,235,.78)";ctx.fill();
+      ctx.fillStyle="rgba(221,234,234,.64)";ctx.font="9px Courier New";ctx.textAlign="center";ctx.fillText(o.t,o.x,o.y+21);
+    }
+    ctx.restore();
+  }
+  function draw(t) {
+    ctx.setTransform(1,0,0,1,0,0);
+    ctx.fillStyle="#03060b";ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.setTransform(scale,0,0,scale,(canvas.width-W*scale)/2,(canvas.height-H*scale)/2);
+    const bg=ctx.createRadialGradient(450,760,20,450,760,740);
+    bg.addColorStop(0,"#10151c");bg.addColorStop(.52,"#070b11");bg.addColorStop(1,"#03060b");
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    drawNebula(t);drawDust(t);
+    drawNetwork(t);drawStreams(t);drawHold(t);drawOutcomes(t);
+    if(t>=36){
+      ctx.save();ctx.globalCompositeOperation="screen";
+      const z=(t-36)/4;
+      ctx.beginPath();ctx.ellipse(450,790,170+z*95,210+z*120,0,0,Math.PI*2);
+      ctx.strokeStyle="rgba(148,211,216,"+(0.16*(1-z*.7))+")";ctx.lineWidth=1;ctx.stroke();ctx.restore();
+    }
+  }
+  function copyFor(t) {
+    const scene=sceneFor(t);
+    let h=scene.h,s=scene.s,k=scene.k;
+    if(scene.key==="gates"){
+      const i=Math.min(9,Math.floor(t-18));
+      h="G"+i+" — "+gateNames[i]+".";
+      k="04 / ORDERED GATES · "+String(i+1).padStart(2,"0")+" OF 10";
+    }else if(scene.key==="core"){
+      const index=Math.floor((t-8)*1.05)%principleNames.length;
+      s=principleNames[index];
+      k="03 / THE CORE · PRINCIPLE "+String(index+1).padStart(2,"0")+" OF 35";
+    }
+    return {key:scene.key+"|"+h+"|"+s,k:k,h:h,s:s,tag:scene.tag};
+  }
+  function updateText(t) {
+    const next=copyFor(t);
+    if(next.key===signature)return;
+    signature=next.key;
+    if(reduceMotion){
+      kickerEl.textContent=next.k;headlineEl.textContent=next.h;subtitleEl.textContent=next.s;return;
+    }
+    caption.classList.add("out");
+    window.setTimeout(()=>{
+      kickerEl.textContent=next.k;headlineEl.textContent=next.h;subtitleEl.textContent=next.s;
+      caption.classList.remove("out");
+    },210);
+  }
+  function frame(now) {
+    const t=reduceMotion?19:(now/1000)%LOOP;
+    draw(t);updateText(t);
+    if(!reduceMotion)requestAnimationFrame(frame);
+  }
+  resize();
+  if(reduceMotion){frame(0)}else{requestAnimationFrame(frame)}
+  window.addEventListener("resize",resize,{passive:true});
+})();
+</script>
+</body>
+</html>

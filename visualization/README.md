@@ -6,6 +6,10 @@ Interactive single-file visualisation of the [master framework](../Residential_I
 
 The canonical map includes the approved G0, G1–G4 and G5–G9 execution overlays and the current G1 replay status. The Core, gate sequence and case decisions remain unchanged. See the [live verification receipt](../delivery/Neural_Map_Live_Verification_2026-11-12.md).
 
+## Portrait motion graphic — 3 December 2026
+
+[Open the motion graphic](https://brandonkow.github.io/core/Decision_Engine_Neural_Motion_Graphic.html) · [HTML source](Decision_Engine_Neural_Motion_Graphic.html). A self-contained 9:16 full-bleed animation builds the framework as an organic neural field: evidence and informed judgment enter the network, the divergence control scans for a material gap, the 35 frozen principles appear as a connected body, and G0–G9 emerge as ordered points within the field. The first-unresolved hold and the four existing G9 decisions appear as later motion scenes, followed by the learning loop. There are no dashboard panels or case states. Motion is illustrative and does not mark a gate passed or select an outcome. Reduced-motion settings show a stable frame; the accessible text names all 35 principles and the current gate sequence. The visual grouping adds no Core taxonomy or decision rule.
+
 ## Motion-first gate-flow alternative — 3 December 2026
 
 [Open the alternative map](https://brandonkow.github.io/core/Alternative_Decision_Map.html) · [HTML source](Decision_Engine_Neural_Map_Alternative.html). This view uses a two-row particle trace to explain the existing G0–G9 sequence, a cross-gate Evidence–Judgment Divergence lens, the first-unresolved-gate hold rule, and the four existing G9 decisions. It is a condensed reading aid; the full principle network remains canonical. It shows no case state and changes no Core, SOP, gate definition or decision.
