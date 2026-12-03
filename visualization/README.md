@@ -6,10 +6,6 @@ Interactive single-file visualisation of the [master framework](../Residential_I
 
 The canonical map includes the approved G0, G1–G4 and G5–G9 execution overlays and the current G1 replay status. The Core, gate sequence and case decisions remain unchanged. See the [live verification receipt](../delivery/Neural_Map_Live_Verification_2026-11-12.md).
 
-## Portrait motion graphic — 3 December 2026
-
-[Open the motion graphic](https://brandonkow.github.io/core/Decision_Engine_Neural_Motion_Graphic.html) · [HTML source](Decision_Engine_Neural_Motion_Graphic.html). A self-contained 9:16 full-bleed animation builds the framework as an organic neural field: evidence and informed judgment enter the network, the divergence control scans for a material gap, the 35 frozen principles appear as a connected body, and G0–G9 emerge as ordered points within the field. The first-unresolved hold and the four existing G9 decisions appear as later motion scenes, followed by the learning loop. There are no dashboard panels or case states. Motion is illustrative and does not mark a gate passed or select an outcome. Reduced-motion settings show a stable frame; the accessible text names all 35 principles and the current gate sequence. The visual grouping adds no Core taxonomy or decision rule.
-
 ## Motion-first gate-flow alternative — 3 December 2026
 
 [Open the alternative map](https://brandonkow.github.io/core/Alternative_Decision_Map.html) · [HTML source](Decision_Engine_Neural_Map_Alternative.html). This view uses a two-row particle trace to explain the existing G0–G9 sequence, a cross-gate Evidence–Judgment Divergence lens, the first-unresolved-gate hold rule, and the four existing G9 decisions. It is a condensed reading aid; the full principle network remains canonical. It shows no case state and changes no Core, SOP, gate definition or decision.
@@ -44,7 +40,6 @@ See [current verification](VERIFICATION_2026-10-18.md) and [machine receipt](ver
 | sop/Post_Completion_Market_Judgment_Execution_2026-10-14.md | `9b1d6d8d8706391c413e011ebcec9aa932691b205ab6ef35a947707c03251335` |
 
 The other seven original source hashes remain unchanged. The frozen master hash remains `1fbf607a78111bc007736fe0cc8109ad3967939a2dcc7ff54f017b491172e86b`.
-
 
 ## Status and boundary
 
@@ -85,7 +80,6 @@ These checks cover the file's fidelity and behaviour only. They are not market o
 - The coverage calculator uses the same instalment formula as `execution-release-2026-10-07/financial_engine.py` (90% of price, 4%, 420 months).
 - Interaction smoke test in desktop light, desktop dark and phone widths: no script errors, no horizontal overflow, all modes and controls exercised.
 - A four-lens review (link provenance, decision logic, attribution and scope, code behaviour) raised 41 findings. The review was stopped before its own adversarial verifiers finished, to conserve usage, so each finding was checked against the sources by hand. All were addressed: corrected links, provenance labels, row counts and citations; source wording restored where a step had firmed up "ordinarily yields" or "may be a hard Gate"; Run-a-path inputs relabelled so only an established failure can produce Reject; the shortfall, unresolved flags and unverified coverage carried into every decision's rationale; and fixes for keyboard focus, pointer handling, calculator rounding, and a page-scroll defect in the Run-a-path form.
-
 
 ## Independent verification continuation
 
