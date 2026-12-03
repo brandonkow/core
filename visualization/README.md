@@ -2,13 +2,23 @@
 
 Interactive single-file visualisation of the [master framework](../Residential_Investment_Framework.md) and its SOP layer, built on 7 October 2026 at the user's request. Use the [interactive map](https://brandonkow.github.io/core/) after the Pages deployment passes, or download [Decision_Engine_Neural_Map.html](Decision_Engine_Neural_Map.html) and open it in a browser. Fonts load from Google Fonts; without a network connection the page falls back to system fonts and still works.
 
+## Current source state — 12 November 2026
+
+The canonical map includes the approved G0, G1–G4 and G5–G9 execution overlays and the current G1 replay status. The Core, gate sequence and case decisions remain unchanged. See the [live verification receipt](../delivery/Neural_Map_Live_Verification_2026-11-12.md).
+
+## Motion-first gate-flow alternative — 3 December 2026
+
+[Open the alternative map](https://brandonkow.github.io/core/Alternative_Decision_Map.html) · [HTML source](Decision_Engine_Neural_Map_Alternative.html). This view uses a two-row particle trace to explain the existing G0–G9 sequence, a cross-gate Evidence–Judgment Divergence lens, the first-unresolved-gate hold rule, and the four existing G9 decisions. It is a condensed reading aid; the full principle network remains canonical. It shows no case state and changes no Core, SOP, gate definition or decision.
+
+## Full neural map
+
 The map lays the framework out as a left-to-right network: evidence and informed judgment, the Evidence–Judgment Divergence check (four-state logic, families A–D, falsifiable hypothesis, flag status, margin of safety), the 35 frozen Core principles, the ordered G0–G9 gates with their divergence watchpoints and stop rules, the SOP steps and diagnostics, the execution supplement's financial tests, the four G9 decisions and investment roles, and the learning loop (miss record, F1–F12, candidates, promotion threshold). It has four modes:
 
 - **Explore**: hover or click a node to see what feeds it and what it feeds, with the source quote and the provenance of every link.
 - **Walk the reasoning**: sixteen steps from evidence intake to G9 and the learning loop.
 - **Run a path**: set the evidence state at each gate and see which of the four G9 decisions the framework's precedence rules allow, with the rules that fired.
 
-## Current update — 18 October 2026
+## Historical map update — 18 October 2026
 
 The user paused underwriting/outreach and explicitly requested a map update. Current financial execution now follows SOP v2, including gross new-launch financing versus nett yield, event-based rent/commission treatment, fit-out/repair defaults and the calibrated stresses. Historical source quotations and all 35 Core principles / G0-G9 remain intact.
 
